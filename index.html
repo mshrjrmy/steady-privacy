@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steady – Privacy Notice</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f8f5;--fg:#24302a;--muted:#5d6a62;--accent:#40725A;--card:#fff;--line:#e4e7e0}
+@media (prefers-color-scheme:dark){:root{--bg:#151a17;--fg:#e6ebe7;--muted:#a3ada6;--accent:#7fb89a;--card:#1d2420;--line:#2c342f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 12px}
+h2{font-size:1.15rem;margin:32px 0 8px}
+p,li{color:var(--fg)}
+ul{padding-left:1.2em}
+a{color:var(--accent)}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Steady Privacy Notice</h1>
+<p><strong>Effective date:</strong> 14 November 2026</p>
+<h2>Who is responsible</h2>
+<p>The data controller is <strong>Webstudio Coding (IČO: 17670501)</strong>, located at <strong>Tyršova 775, 280 02 Kolín, Czech Republic</strong>. Privacy contact: <strong>jaroslav.webstudio.org@gmail.com</strong>. This draft describes the current Steady Android app and browser version; update it whenever the app's data practices change.</p>
+<h2>Information Steady handles</h2>
+<p>Steady handles information you enter to provide its tracker features:</p>
+<ul>
+<li>weight measurements and their dates;</li>
+<li>height, age, the formula sex setting, activity level, and calorie goal used for estimates;</li>
+<li>food or drink names, calorie values, and log dates;</li>
+<li>fluid intake amounts, times, and dates, plus your personal daily fluid goal;</li>
+<li>preferences such as weight units, theme, and height units.</li>
+</ul>
+<p>Weight and profile information can reveal information about health. BMI and calorie recommendations are calculated from your entries and are estimates; the calculated values are not separately synced.</p>
+<p>If you choose Google sign-in and cloud sync, Google/Firebase also handles your Google account identifier (Firebase user ID), name, and email address for authentication and account association. Google services may process technical information such as IP address, device/app details, and request/security logs to operate and protect those services.</p>
+<h2>Where data is stored and why</h2>
+<p>Without cloud sync, tracker entries and preferences are stored in the app's local storage on your device or in the browser's local storage. They remain there until you clear app/browser data or uninstall the app; device backup behavior may also depend on your operating-system settings. The browser version also caches the app shell and bundled fonts so it can load offline.</p>
+<p>Cloud sync is optional and currently works in the Android app. If you sign in and explicitly opt in, Steady sends your dated weight entries, profile fields, and dated food and fluid intake logs plus the personal daily fluid goal to Cloud Firestore under your Firebase user ID so they can be synchronized with your account. Firebase Authentication handles Google sign-in. The app uses the data to provide tracking, BMI/calorie estimates, and synchronization. Steady does not include an analytics SDK. The Android app includes an advertising SDK, described in the next section.</p>
+<h2>Advertising (Android app)</h2>
+<p>The Android app shows one banner ad at the bottom of the screen, served by Google AdMob. To show ads, measure them and prevent fraud, Google may collect your device's advertising ID, IP address, approximate location derived from it, device and app information, and how you interact with ads. Steady never shares your weight, profile, food or fluid entries with Google AdMob and does not use them to choose ads. Ads are limited to content suitable for general audiences with parental guidance (PG).</p>
+<p>If you are in the EEA, the UK or Switzerland, Google's consent message asks for your choices before any ads load, and you can change them at any time with <strong>Ad privacy choices</strong> in the Account tab. If you do not consent to personalised ads, Google may still show non-personalised ads, which use limited data such as approximate location and still rely on identifiers for frequency capping, fraud prevention and aggregated reporting. You can reset or delete your advertising ID in your Android settings. The browser version of Steady shows no ads.</p>
+<ul>
+<li><a rel="noopener" href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+<li><a rel="noopener" href="https://support.google.com/admob/answer/6128543">Google AdMob and user privacy</a></li>
+</ul>
+<p>The proposed basis for optional cloud synchronization of health-related data is your explicit consent. You can withdraw it by turning off sync and signing out in the Account tab. Withdrawal stops future sync; it does not itself remove data already stored in Firestore. For local app functions, the information is processed on your device at your direction to provide the features you use. The app owner should confirm the applicable legal bases before release.</p>
+<h2>Service providers and international processing</h2>
+<p>Google provides Google Sign-In, Firebase Authentication, and Cloud Firestore. Google generally acts as a processor for customer data supplied to Firebase, under the applicable Firebase data-processing terms. Firebase currently documents that Firebase Authentication processes data in the United States; Cloud Firestore processing depends on the database location and may use Google infrastructure in other locations. The project owner must confirm the configured Firestore location and applicable transfer safeguards.</p>
+<ul>
+<li><a rel="noopener" href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a></li>
+<li><a rel="noopener" href="https://firebase.google.com/terms/data-processing-terms/">Firebase data processing and security terms</a></li>
+<li><a rel="noopener" href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+<p>The browser version of Steady does not set cookies or use advertising, analytics, or cross-site tracking technologies. It uses local storage for entries and preferences and the browser cache for app files to provide the requested tracker and offline loading; these are not used to track you across sites. Android stores app data and Firebase sign-in state in the app sandbox, and Firestore may keep an offline cache of synced records. Fonts are bundled with the app and are not requested from Google Fonts. The Android app contacts Google when you choose Google sign-in and cloud sync, and Google AdMob to load the banner ad as described above.</p>
+<h2>Retention and deletion</h2>
+<p>Local information remains on your device/browser until you remove it or clear the relevant app/browser storage. Signing out stops future synchronization but does not delete the cloud copy. Cloud records are retained until the controller deletes them following a valid deletion request or otherwise removes the account data. To request access, correction, export, or deletion of synced information, contact <strong>jaroslav.webstudio.org@gmail.com</strong> and include the Google account email used in Steady. Do not include weight or other health details in the request unless needed to identify the records.</p>
+<p>Google's own service logs and backup deletion timelines are governed by Google's terms and policies. A request to the app owner does not immediately erase copies held in provider backup systems.</p>
+<h2>Your choices and rights</h2>
+<p>You can use local tracking without enabling cloud sync. You can correct or remove entries in the app, withdraw optional sync consent by signing out, and contact the controller to ask about access, correction, deletion, restriction, objection, or portability rights that apply to you. You may also complain to your supervisory authority. In the Czech Republic, this is the <a rel="noopener" href="https://uoou.gov.cz/">Office for Personal Data Protection (ÚOOÚ)</a>.</p>
+<h2>Security</h2>
+<p>Cloud access is restricted by Firebase Authentication and Firestore rules to the signed-in account. Providers describe encryption in transit and at rest for relevant Firebase services. No internet service or local device can be guaranteed completely secure. Keep your device and Google account secure.</p>
+<h2>Health disclaimer</h2>
+<p>Steady is a personal tracking tool, not medical software or a healthcare service. Its BMI and calorie figures are rough estimates, not a diagnosis, treatment, or individualized medical advice. Ask a qualified healthcare professional before making health, nutrition, or exercise decisions, especially if you are under 18, pregnant, have a medical condition, or have a history of disordered eating.</p>
+<h2>Changes and contact</h2>
+<p>The controller may update this notice when data practices change. The current version and effective date will be shown in the app. Privacy questions or requests: <strong>jaroslav.webstudio.org@gmail.com</strong>.</p>
+</article>
+<footer>Steady · Webstudio Coding</footer>
+</main>
+</body>
+</html>
